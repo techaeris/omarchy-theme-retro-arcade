@@ -1,0 +1,71 @@
+# Retro Arcade — 1981 Vector Noir ("Phosphor Black & Vector Noir") — Omarchy 4.6+ Theme Palette
+# Built natively on Omarchy 4.6's colors.toml template engine • built by TECHAERIS
+# Primary: Phosphor Black (#0a0b10), Cabinet Shadow (#111420), CRT Bezel (#1a1f33)
+# Accents: Electric CRT Cyan (#00d4ff), Arcade Amber Yellow (#ffc83d), Laser Red (#ff2a55), Neon Coin-Op Magenta (#d926a9)
+
+mode = "dark"
+
+# Core Accents & Surfaces
+accent = "#00d4ff"
+accent_secondary = "#ffc83d"
+cursor = "#ffc83d"
+selection = "#1d2a44"
+selection_background = "#1d2a44"
+selection_foreground = "#f7faff"
+muted = "#6e7b99"
+
+# Boot Splash & Login Accents
+splash_accent = "#00d4ff"
+splash_foreground = "#f7faff"
+
+# Backgrounds (Phosphor Black, Cabinet Shadow & CRT Bezel)
+background = "#0a0b10"
+dark_surface = "#111420"
+dark_background = "#111420"
+darker_background = "#05060a"
+lighter_background = "#1a1f33"
+
+# Foregrounds (Phosphor White & Vector White)
+foreground = "#e6edf7"
+dark_foreground = "#8e9bb8"
+light_foreground = "#eff4fc"
+bright_foreground = "#f7faff"
+
+# Hyprland & Shell Active/Inactive Border Gradients (Electric CRT Cyan -> Arcade Amber Yellow -> Phosphor White)
+hyprland_active_border = "rgba(00d4ffee) rgba(ffc83dee) rgba(e6edf7ee) 45deg"
+hyprland_inactive_border = "rgba(1a1f33cc)"
+
+# Semantic Colors (Omarchy 4.6 Native Templates — WCAG AA/AAA verified on #0a0b10)
+red = "#ff2a55"
+green = "#22e58b"
+yellow = "#ffc83d"
+orange = "#ff9233"
+blue = "#3b82f6"
+magenta = "#d926a9"
+cyan = "#00d4ff"
+brown = "#b87938"
+
+bright_red = "#ff5c7c"
+bright_green = "#5cf2ab"
+bright_yellow = "#ffd970"
+bright_blue = "#60a5fa"
+bright_magenta = "#f059c8"
+bright_cyan = "#5ee6ff"
+
+# Standard 16-Color ANSI Palette (Phosphor Black & Vector Noir Specification)
+color0 = "#0a0b10"
+color1 = "#ff2a55"
+color2 = "#22e58b"
+color3 = "#ffc83d"
+color4 = "#3b82f6"
+color5 = "#d926a9"
+color6 = "#00d4ff"
+color7 = "#e6edf7"
+color8 = "#1a1f33"
+color9 = "#ff5c7c"
+color10 = "#5cf2ab"
+color11 = "#ffd970"
+color12 = "#60a5fa"
+color13 = "#f059c8"
+color14 = "#5ee6ff"
+color15 = "#f7faff"

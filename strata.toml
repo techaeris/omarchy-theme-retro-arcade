@@ -1,0 +1,21 @@
+# Retro Arcade — 1981 Vector Noir — Custom Strata File Manager Palette
+# Strata follows Omarchy live via ~/.config/strata/settings.toml (mode = "omarchy"),
+# and this standalone palette registers "Retro Arcade" in Strata's Your Themes library.
+
+[[themes]]
+id = "retro-arcade"
+name = "Retro Arcade"
+background = "#0a0b10"
+surface = "#111420"
+text = "#e6edf7"
+accent = "#00d4ff"
+danger = "#ff2a55"
+muted = "#1a1f33"
+highlight = "#1d2a44"
+border = "#6e7b99"
+dim_text = "#8e9bb8"
+syntax_keyword = "#00d4ff"
+syntax_string = "#22e58b"
+syntax_constant = "#ffc83d"
+syntax_type = "#60a5fa"
+syntax_preprocessor = "#f059c8"

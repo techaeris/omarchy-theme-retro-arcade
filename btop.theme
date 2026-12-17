@@ -1,0 +1,96 @@
+# Retro Arcade — 1981 Vector Noir — Phosphor Black & Vector Noir btop Theme
+# Phosphor Black, Cabinet Shadow, Electric CRT Cyan, Arcade Amber Yellow, Phosphor Green & Laser Red
+
+# Main background
+theme[main_bg]="#0a0b10"
+
+# Main text color
+theme[main_fg]="#e6edf7"
+
+# Title color for boxes
+theme[title]="#f7faff"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#ffc83d"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#1d2a44"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#f7faff"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#6e7b99"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#e6edf7"
+
+# Background color of the percentage meters
+theme[meter_bg]="#1a1f33"
+
+# Misc colors for processes box
+theme[proc_misc]="#8e9bb8"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#00d4ff"
+theme[mem_box]="#ffc83d"
+theme[net_box]="#22e58b"
+theme[proc_box]="#d926a9"
+
+# Box divider line and small boxes line color
+theme[div_line]="#1d2a44"
+
+# Temperature graph color (Phosphor Green -> Arcade Amber -> Laser Red)
+theme[temp_start]="#22e58b"
+theme[temp_mid]="#ffc83d"
+theme[temp_end]="#ff2a55"
+
+# CPU graph colors (Cobalt Grid Blue -> Electric CRT Cyan -> Arcade Amber Yellow)
+theme[cpu_start]="#3b82f6"
+theme[cpu_mid]="#00d4ff"
+theme[cpu_end]="#ffc83d"
+
+# Mem/Disk free meter
+theme[free_start]="#22e58b"
+theme[free_mid]="#5cf2ab"
+theme[free_end]="#5ee6ff"
+
+# Mem/Disk cached meter
+theme[cached_start]="#3b82f6"
+theme[cached_mid]="#60a5fa"
+theme[cached_end]="#00d4ff"
+
+# Mem/Disk available meter
+theme[available_start]="#00d4ff"
+theme[available_mid]="#ffc83d"
+theme[available_end]="#ffd970"
+
+# Mem/Disk used meter (Arcade Amber -> Neon Coin-Op Magenta -> Laser Red)
+theme[used_start]="#ffc83d"
+theme[used_mid]="#d926a9"
+theme[used_end]="#ff2a55"
+
+# Download graph colors (Electric CRT Cyan -> Bright Cyan -> Phosphor Green)
+theme[download_start]="#00d4ff"
+theme[download_mid]="#5ee6ff"
+theme[download_end]="#22e58b"
+
+# Upload graph colors (Cobalt Grid Blue -> Neon Coin-Op Magenta -> Bright Magenta)
+theme[upload_start]="#3b82f6"
+theme[upload_mid]="#d926a9"
+theme[upload_end]="#f059c8"
+
+# Process box color gradient
+theme[process_start]="#00d4ff"
+theme[process_mid]="#ffc83d"
+theme[process_end]="#ff2a55"
+
+# Graph gradient colors
+theme[gradient_color_0]="#0a0b10"
+theme[gradient_color_1]="#111420"
+theme[gradient_color_2]="#1a1f33"
+theme[gradient_color_3]="#1d2a44"
+theme[gradient_color_4]="#3b82f6"
+theme[gradient_color_5]="#00d4ff"
+theme[gradient_color_6]="#ffc83d"
+theme[gradient_color_7]="#f7faff"

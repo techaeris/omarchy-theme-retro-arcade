@@ -1,0 +1,11 @@
+/* Retro Arcade — 1981 Vector Noir — Waybar Phosphor Black & Vector Noir Palette */
+@define-color background #0a0b10;
+@define-color surface #111420;
+@define-color foreground #e6edf7;
+@define-color bright_foreground #f7faff;
+@define-color accent #00d4ff;
+@define-color accent_secondary #ffc83d;
+@define-color selection #1d2a44;
+@define-color muted #6e7b99;
+@define-color critical #ff2a55;
+@define-color border #1a1f33;

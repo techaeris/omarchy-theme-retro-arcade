@@ -1,0 +1,126 @@
+# Retro Arcade — 1981 Vector Noir — Omarchy 4.6 Shell Theme (Bar, Launcher, Menus, Notifications, Lockscreen, OSD)
+# Phosphor Black & Cabinet Shadow surfaces, Phosphor White typography,
+# Electric CRT Cyan & Arcade Amber Yellow accents, Deep Cobalt Glow selections, and Laser Red alerts.
+
+[bar]
+background       = "#0a0b10"
+background-alpha = 0.94
+text             = "#e6edf7"
+active           = "#00d4ff"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "rgba(00d4ffee) rgba(ffc83dee) rgba(e6edf7ee) 45deg"
+active-border-foreground = "rgba(00d4ffee) rgba(ffc83dee) 45deg"
+
+[controls]
+normal-color        = "#e6edf7"
+normal-fill-alpha   = 0.05
+normal-border       = "#6e7b99"
+normal-border-width = 1
+normal-border-alpha = 0.42
+
+hover-cursor-color        = "#5ee6ff"
+hover-cursor-fill-alpha   = 0.12
+hover-cursor-border       = "#00d4ff"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.62
+
+focus-color        = "#00d4ff"
+focus-fill-alpha   = 0.14
+focus-border       = "#ffc83d"
+focus-border-width = 1
+focus-border-alpha = 0.72
+
+selected-color        = "#1d2a44"
+selected-fill-alpha   = 0.78
+selected-border       = "#00d4ff"
+selected-border-width = 1
+selected-border-alpha = 0.88
+
+pressed-fill-alpha   = 0.30
+selection-fill-alpha = 0.56
+
+[popups]
+background       = "#111420"
+background-alpha = 0.96
+text             = "#e6edf7"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+
+[tooltip]
+background       = "#111420"
+background-alpha = 0.97
+text             = "#f7faff"
+border           = "hyprland.active-border-foreground"
+border-alpha     = 1.0
+
+[notifications]
+background       = "#111420"
+background-alpha = 0.96
+text             = "#e6edf7"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+countdown        = "#ffc83d"
+
+[launcher]
+background                = "#0a0b10"
+background-alpha          = 0.96
+text                      = "#e6edf7"
+border                    = "hyprland.active-border"
+border-alpha              = 1.0
+scrim                     = "#05060a"
+scrim-alpha               = 0.70
+selected-background       = "#1d2a44"
+selected-background-alpha = 0.82
+selected-text             = "#f7faff"
+selected-border           = "#00d4ff"
+selected-border-alpha     = 0.88
+
+[menu]
+background                = "#0a0b10"
+background-alpha          = 0.96
+text                      = "#e6edf7"
+border                    = "hyprland.active-border-foreground"
+border-alpha              = 1.0
+scrim                     = "#05060a"
+scrim-alpha               = 0.70
+selected-background       = "#1d2a44"
+selected-background-alpha = 0.82
+selected-text             = "#f7faff"
+selected-border           = "#ffc83d"
+selected-border-alpha     = 0.82
+
+[polkit]
+background       = "#111420"
+background-alpha = 0.98
+text             = "#e6edf7"
+text-error       = "#ff5c7c"
+border           = "hyprland.active-border"
+border-error     = "#ff2a55"
+border-alpha     = 1.0
+scrim            = "#05060a"
+scrim-alpha      = 0.74
+accent           = "#00d4ff"
+
+[lock]
+background       = "#0a0b10"
+background-alpha = 0.88
+text             = "#f7faff"
+placeholder      = "#6e7b99"
+text-error       = "#ff5c7c"
+border           = "rgba(00d4ffee) rgba(ffc83dee) 45deg"
+border-active    = "hyprland.active-border"
+border-error     = "#ff2a55"
+border-alpha     = 1.0
+selection        = "#00d4ff"
+selection-alpha  = 0.45
+
+[image-picker]
+text                    = "#e6edf7"
+selected-border         = "#00d4ff"
+selected-border-alpha   = 1.0
+unselected-border       = "#6e7b99"
+unselected-border-alpha = 0.42

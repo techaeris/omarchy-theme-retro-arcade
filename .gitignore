@@ -1,0 +1,9 @@
+# Temporary and local build artifacts
+__pycache__/
+*.pyc
+.DS_Store
+source-art/
+*.bak
+*.tmp
+*.swp
+*~

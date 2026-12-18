@@ -166,6 +166,16 @@ cp fastfetch/retro-arcade.txt fastfetch/config.jsonc ~/.config/fastfetch/
 
 #### 3. Lockscreen Explorer QML Designs (`RetroArcadeCabinet.qml` & `RetroArcadeHUD.qml`)
 
+| Centered Cabinet (`RetroArcadeCabinet.qml`) | Asymmetric Vector HUD (`RetroArcadeHUD.qml`) |
+| :---: | :---: |
+| ![RetroArcadeCabinet Lockscreen](assets/lockscreen-retro-arcade-cabinet.webp) | ![RetroArcadeHUD Lockscreen](assets/lockscreen-retro-arcade-hud.webp) |
+
+<div align="center">
+  <em>Two optional Lockscreen Explorer presets: Centered Phosphor-Cyan &amp; Amber Cabinet over Stage 18 &amp; Asymmetric Bottom-Left 1981 High-Score / <code>INSERT COIN</code> Vector HUD over Stage 02</em>
+</div>
+
+<br />
+
 ```bash
 mkdir -p ~/.config/omarchy/lock-designs
 cp lock-designs/RetroArcadeCabinet.qml lock-designs/RetroArcadeHUD.qml ~/.config/omarchy/lock-designs/

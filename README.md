@@ -182,6 +182,22 @@ cp lock-designs/RetroArcadeCabinet.qml lock-designs/RetroArcadeHUD.qml ~/.config
 omarchy-shell lock rescanDesigns
 ```
 
+#### 4. Custom ASCII Screensaver
+
+<div align="center">
+  <img src="assets/screensaver-preview.webp" alt="1980s Retro Arcade — 1981 Vector Noir Custom ASCII Screensaver Preview" width="100%" />
+  <br />
+  <em>Custom Omarchy 4.6+ UTF-8 block-art screensaver (<code>screensaver/screensaver.txt</code>) featuring a classic 1981 coin-op HUD, twin-cannon Galaga/Gyruss-style pixel starship, and chunky <code>INSERT COIN</code> arcade block typography</em>
+</div>
+
+<br />
+
+```bash
+mkdir -p ~/.config/omarchy/branding
+cp screensaver/screensaver.txt ~/.config/omarchy/branding/screensaver.txt
+omarchy launch screensaver force
+```
+
 ---
 
 ## License & Attribution

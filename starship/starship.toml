@@ -1,0 +1,44 @@
+# Retro Arcade — 1981 Vector Noir — Starship Prompt
+# Minimal prompt mapped to the Retro Arcade — 1981 Vector Noir palette
+# Palette: Base (#0A0B10) | Border (#1D2A44) | Muted (#8E9BB8) |
+#          Foreground (#E6EDF7) | Accent (#00D4FF) | Critical (#FF2A55)
+
+add_newline = true
+command_timeout = 200
+format = "$directory$git_branch$git_status$cmd_duration$character"
+
+[character]
+success_symbol = "[❯](bold #00D4FF)"
+error_symbol = "[❯](dimmed #8E9BB8)"
+
+[directory]
+style = "#8E9BB8"
+truncation_length = 2
+truncation_symbol = "…/"
+repo_root_style = "bold #8E9BB8"
+repo_root_format = "[$repo_root]($repo_root_style)[$path]($style)[$read_only]($read_only_style) "
+read_only = " 󰌾"
+read_only_style = "#FF2A55"
+
+[git_branch]
+format = "[$branch]($style) "
+style = "#E6EDF7"
+
+[git_status]
+format = '[$all_status$ahead_behind]($style)'
+style = "#E6EDF7"
+modified = "[●](#00D4FF) "
+untracked = "[?](#00D4FF) "
+deleted = "[×](#FF2A55) "
+conflicted = "[!](#FF2A55 bold) "
+staged = "[+](#E6EDF7) "
+renamed = "[»](#E6EDF7) "
+ahead = "[⇡${count}](#E6EDF7) "
+behind = "[⇣${count}](#8E9BB8) "
+diverged = "[⇕⇡${ahead_count}⇣${behind_count}](#00D4FF) "
+up_to_date = ""
+stashed = ""
+
+[cmd_duration]
+min_time = 2_000
+format = "[$duration](#8E9BB8) "

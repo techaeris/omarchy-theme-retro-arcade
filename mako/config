@@ -1,0 +1,53 @@
+# Retro Arcade — 1981 Vector Noir — Mako Notification Theme
+# Surface (#111420), Base (#0A0B10), Foreground (#E6EDF7),
+# Border (#1D2A44), Muted (#8E9BB8), Accent (#00D4FF / #FF2A55)
+
+# Typography & Layout
+font=JetBrainsMono Nerd Font 10.5
+anchor=top-right
+layer=overlay
+width=360
+height=140
+margin=12
+padding=14,16
+max-visible=5
+sort=-time
+markup=1
+actions=1
+icons=1
+max-icon-size=40
+format=<b>%s</b>\n%b
+
+# Surface, Sharp Geometry & Primary Accent Border
+background-color=#111420EE
+text-color=#E6EDF7
+border-size=1
+border-color=#00D4FF
+border-radius=0
+progress-color=over #00D4FF44
+
+# Sensible Timeouts
+default-timeout=5000
+ignore-timeout=0
+
+[urgency=low]
+background-color=#111420E6
+text-color=#8E9BB8
+border-color=#1D2A44
+border-size=1
+default-timeout=3500
+
+[urgency=normal]
+background-color=#111420EE
+text-color=#E6EDF7
+border-color=#00D4FF
+border-size=1
+default-timeout=5000
+
+[urgency=high]
+background-color=#0A0B10F5
+text-color=#E6EDF7
+border-color=#FF2A55
+border-size=3
+default-timeout=0
+ignore-timeout=1
